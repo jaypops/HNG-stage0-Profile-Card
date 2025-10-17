@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <article class="profile-card" data-testid="test-profile-card">
+      <header class="profile-header">
+        <figure class="profile-avatar">
+          <img
+            src="./pic.jpeg"
+            alt="Profile picture of Timothy Timothy"
+            data-testid="test-user-avatar"
+          />
+        </figure>
+        <div>
+          <h2 class="profile-name" data-testid="test-user-name">
+            Timothy Teniola
+          </h2>
+          <p class="profile-time" data-testid="test-user-time"></p>
+        </div>
+      </header>
+
+      <div class="profile-content">
+        <section class="profile-section">
+          <h3 class="section-title">About Me</h3>
+          <p class="profile-bio" data-testid="test-user-bio">
+            Frontend developer with a passion for creating accessible,
+            responsive web experiences. I love solving complex problems with
+            elegant solutions and continuously learning new technologies. When
+            I'm not coding, you can watching anime, gaming, or experimenting in
+            the kitchen.
+          </p>
+        </section>
+
+        <section class="profile-section">
+          <h3 class="section-title">Connect With Me</h3>
+          <nav>
+            <ul class="social-links" data-testid="test-user-social-links">
+              <li>
+                <a
+                  href="https://x.com/TimothyTeniola?t=KqtDU0qn7ReuV-RMTa5rdw&s=09"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-twitter"
+                >
+                  <span aria-hidden="true"><i data-lucide="twitter"></i></span>
+                  <span class="sr-only">X</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/jaypops?tab=repositories"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-github"
+                >
+                  <span aria-hidden="true"><i data-lucide="github"></i></span>
+                  <span class="sr-only">GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/teniola-timothy-451ba4255?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-linkedin"
+                >
+                  <span aria-hidden="true"><i data-lucide="linkedin"></i></span>
+                  <span class="sr-only">LinkedIn</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </section>
+
+        <section class="profile-section">
+          <h3 class="section-title">Hobbies</h3>
+          <ul class="item-list" data-testid="test-user-hobbies">
+            <li>Gaming</li>
+            <li>Music</li>
+            <li>Cooking</li>
+            <li>Coding</li>
+          </ul>
+        </section>
+
+        <section class="profile-section">
+          <h3 class="section-title">Dislikes</h3>
+          <ul class="item-list" data-testid="test-user-dislikes">
+            <li>Loud chewing</li>
+            <li>Traffic jams</li>
+            <li>coffee</li>
+          </ul>
+        </section>
+      </div>
+    </article>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
